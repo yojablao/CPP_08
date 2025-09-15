@@ -5,13 +5,12 @@ int main()
     MutantStack<int> mstack;
     mstack.push(13);
     mstack.push(37);
-    // std::cout << mstack.top() << std::endl;
+    std::cout << mstack.top() << "   lll"<< std::endl;
     // mstack.pop();
-    // std::cout << mstack.size() << std::endl;
+    std::cout << mstack.size() << "   2lll"<< std::endl;
     mstack.push(4);
     mstack.push(2);
     mstack.push(2002);
-    //[...]
     mstack.push(0);
     MutantStack<int>::iterator it = mstack.begin();
     MutantStack<int>::iterator ite = mstack.end();

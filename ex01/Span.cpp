@@ -1,8 +1,6 @@
 #include "Span.hpp"
 
 
-
-
 Span::Span(unsigned int p):N(p)
 {
     nums.reserve(N);

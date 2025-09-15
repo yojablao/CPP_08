@@ -4,6 +4,9 @@
 #include <string>
 #include <vector>
 #include <exception>
+#include <stdexcept>
+#include <algorithm>
+#include <numeric>
 class Span
 {
     private:
